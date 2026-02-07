@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual da Nota 1000 - Guia ENEM</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f4f7f6; color: #333; line-height: 1.6; }
+        
+        /* Header */
+        header { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 60px 20px; text-align: center; }
+        header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        header p { font-size: 1.2rem; opacity: 0.9; }
+
+        /* Conteúdo Principal */
+        .container { max-width: 1000px; margin: -40px auto 40px; background: white; padding: 40px; border-radius: 15px; shadow: 0 10px 30px rgba(0,0,0,0.1); box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+        
+        .card { padding: 20px; border: 1px solid #eee; border-radius: 10px; transition: transform 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: #fdbb2d; }
+        .card h3 { color: #1a2a6c; margin-bottom: 10px; }
+
+        /* Call to Action */
+        .cta-section { text-align: center; margin-top: 40px; padding: 30px; background: #fff3cd; border-radius: 10px; }
+        .btn { background: #b21f1f; color: white; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 50px; display: inline-block; transition: 0.3s; }
+        .btn:hover { background: #1a2a6c; transform: scale(1.05); }
+
+        footer { text-align: center; padding: 20px; font-size: 0.9rem; color: #777; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Domine o ENEM 2026</h1>
+    <p>O guia definitivo com as estratégias que realmente funcionam para o topo da lista.</p>
+</header>
+
+<div class="container">
+    <h2>Os 4 Pilares da Aprovação</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>✍️ Redação Nota 1000</h3>
+            <p>Não espere o tema. Domine 3 repertórios coringas e a estrutura fixa da introdução à conclusão.</p>
+        </div>
+        <div class="card">
+            <h3>📊 Teoria de Resposta ao Item (TRI)</h3>
+            <p>Aprenda a priorizar questões fáceis. Acertar as difíceis e errar as fáceis derruba sua nota!</p>
+        </div>
+        <div class="card">
+            <h3>⏳ Ciclos de Simulados</h3>
+            <p>Fazer provas antigas com cronômetro é melhor do que ler 500 páginas de apostila.</p>
+        </div>
+        <div class="card">
+            <h3>🧠 Saúde Mental</h3>
+            <p>O ENEM é uma maratona. Sem descanso estratégico, o branco na hora da prova é inevitável.</p>
+        </div>
+    </div>
+
+    <div class="cta-section">
+        <h2>Quer o Cronograma Completo?</h2>
+        <p style="margin-bottom: 20px;">Baixe agora nosso PDF gratuito com os temas que mais caíram nos últimos 5 anos.</p>
+        <a href="#" class="btn">QUERO MEU GUIA GRATUITO</a>
+    </div>
+</div>
+
+<footer>
+    <p>&copy; 2026 Guia do Estudante - Criado com a ajuda do Gemini</p>
+</footer>
+
+</body>
+</html>
